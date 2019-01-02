@@ -4,12 +4,15 @@
 
 Скрипт который подписывает цифровые фотографии.
 
-Что содержит архив
-<br>
-(файлы signature-images (version 1.0).7z.001, signature-images (version 1.0).7z.002, signature-images (version 1.0).7z.003):
+Архивные файлы:
+* signature-images (version 1.0).7z.001
+* signature-images (version 1.0).7z.002
+* signature-images (version 1.0).7z.003
 
-    Каталог Images Examples   - Примеры подписанных фотографий.
-    Каталог Scribus           -
-    signature-images-font.ttf - Каким шрифтом подписывать.
-    signature-images.pdf      - Скрипт завёрнут в pdf (для печати).
-    signature-images.pl       - Сам скрипт.
+Что содержит архив
+
+    Каталог Images Examples        - Примеры подписанных фотографий.
+    Каталог Scribus                -
+    Файл signature-images-font.ttf - Каким шрифтом подписывать.
+    Файл signature-images.pdf      - Скрипт завёрнут в pdf (для печати).
+    Файл signature-images.pl       - Сам скрипт.
