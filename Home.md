@@ -5,9 +5,9 @@
 Скрипт который подписывает цифровые фотографии.
 
 Архивные файлы:
-* signature-images (version 1.0).7z.001
-* signature-images (version 1.0).7z.002
-* signature-images (version 1.0).7z.003
+* **signature-images (version 1.0).7z.001**
+* **signature-images (version 1.0).7z.002**
+* **signature-images (version 1.0).7z.003**
 
 Что содержит архив
 
