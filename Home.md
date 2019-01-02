@@ -1,6 +1,6 @@
 ### Лицензия: Free.
 
-https://github.com/drilnet/programming-perl-signature-images/blob/master/UA.png
+![](https://github.com/drilnet/programming-perl-signature-images/blob/master/UA.png)
 
 Скрипт который подписывает цифровые фотографии.
 
