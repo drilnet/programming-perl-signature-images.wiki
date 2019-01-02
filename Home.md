@@ -27,4 +27,4 @@
 <br>
 Измените каталоги на свои.
 
-Для запуска скрипта: $ perl signature-images.pl
+Для запуска скрипта: **$ perl signature-images.pl**
