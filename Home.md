@@ -4,7 +4,7 @@
 
 Скрипт который подписывает цифровые фотографии.
 <br>
-Используется [**ImageMagick**](http://www.imagemagick.org).
+Используется [ImageMagick](http://www.imagemagick.org).
 
 Архивные файлы:
 * **signature-images (version 1.0).7z.001**
