@@ -3,6 +3,8 @@
 ![](https://github.com/drilnet/programming-perl-signature-images/blob/master/UA.png)
 
 Скрипт который подписывает цифровые фотографии.
+<br>
+Используется **ImageMagick**.
 
 Архивные файлы:
 * **signature-images (version 1.0).7z.001**
@@ -30,3 +32,8 @@
 Измените каталоги Temp_1 и Temp_2 на свои.
 
 Для запуска скрипта: **$ perl signature-images.pl**
+
+Примеры подписанных фотографий см. ниже (изображения были дополнительно пережаты в [Gimp](https://www.gimp.org).):
+
+https://github.com/drilnet/programming-perl-signature-images/blob/master/Example%201.png
+https://github.com/drilnet/programming-perl-signature-images/blob/master/Example%202.png
