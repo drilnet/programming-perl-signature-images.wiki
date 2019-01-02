@@ -36,4 +36,5 @@
 Примеры подписанных фотографий см. ниже (изображения были дополнительно пережаты в [Gimp](https://www.gimp.org).):
 
 ![](https://github.com/drilnet/programming-perl-signature-images/blob/master/Example%201.png)
+
 ![](https://github.com/drilnet/programming-perl-signature-images/blob/master/Example%202.png)
