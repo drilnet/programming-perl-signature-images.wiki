@@ -5,5 +5,6 @@
 **Архив:** [Скрипт который подписывает цифровые фотографии.](https://github.com/drilnet/programming-perl-signature-images)
 
 **Дополнительные ссылки:**
+* Архиватор 7z: [https://www.7-zip.org/](https://www.7-zip.org/download.html)
 * Язык программирования Perl: [http://www.perl.org](http://www.perl.org)
 * Консольный графический редактор ImageMagick: [https://www.imagemagick.org](https://www.imagemagick.org)
