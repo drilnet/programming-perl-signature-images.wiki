@@ -52,5 +52,7 @@
 [Example 2 (High Quality).jpg](<https://github.com/drilnet/programming-perl-signature-images/blob/master/Example%202%20(High%20Quality).jpg>)
 
 **Уважаемый соискатель!**
+<br>
 Нужно подписать фотографии?
+<br>
 Стучите по адресу: dril.net[ухо].mail.ru
