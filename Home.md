@@ -59,3 +59,5 @@
 Чтобы написать, удалите квадратные **скобки** и текст **ухо**, после чего, вставьте правильный знак.
 
 [Скачать архив zip](https://github.com/drilnet/programming-perl-signature-images/archive/signature-images.zip)
+<br>
+[Скачать архив tar.gz](https://github.com/drilnet/programming-perl-signature-images/archive/signature-images.tar.gz)
