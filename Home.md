@@ -57,3 +57,5 @@
 Стучите по адресу: dril.net[ухо].mail.ru
 <br>
 Чтобы написать, удалите квадратные **скобки** и текст **ухо**, после чего, вставьте правильный знак.
+
+[Скачать архив zip](https://github.com/drilnet/programming-perl-signature-images/archive/signature-images.zip)
