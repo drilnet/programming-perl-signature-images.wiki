@@ -11,6 +11,10 @@
 * **signature-images (version 1.0).7z.002**
 * **signature-images (version 1.0).7z.003**
 
+Примечание. 
+Архив можно распаковать с помощью архиватора 7-Zip! 
+[https://www.7-zip.org/](https://www.7-zip.org/)
+
 Что содержит архив
 
     Каталог Images Examples        - Примеры подписанных фотографий.
@@ -38,3 +42,9 @@
 ![](https://github.com/drilnet/programming-perl-signature-images/blob/master/Example%201.png)
 
 ![](https://github.com/drilnet/programming-perl-signature-images/blob/master/Example%202.png)
+
+Примеры изображений в высоком разрешении (оригиналы):
+<br>
+[Example 1 (High Quality).jpg](<https://github.com/drilnet/programming-perl-signature-images/blob/master/Example%201%20(High%20Quality).jpg>)
+<br>
+[Example 2 (High Quality).jpg](<https://github.com/drilnet/programming-perl-signature-images/blob/master/Example%202%20(High%20Quality).jpg>)
