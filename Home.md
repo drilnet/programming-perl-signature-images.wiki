@@ -22,7 +22,7 @@
     Каталог Images Examples        - Примеры подписанных фотографий.
     Каталог Scribus                - Скрипт в формате Scribus'а (для pdf).
     Файл signature-images-font.ttf - Каким шрифтом подписывать.
-    Файл signature-images.pdf      - Скрипт завёрнут в pdf (для печати).
+    Файл signature-images.pdf      - Скрипт в формате pdf (для печати).
     Файл signature-images.pl       - Сам скрипт.
 
 Откройте скрипт в любом текстовом редакторе (файл **signature-images.pl**).
