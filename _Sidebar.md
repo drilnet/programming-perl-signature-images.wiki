@@ -4,4 +4,4 @@
 
 * [Blender 3D. Модель мотора.](https://github.com/drilnet/blender3d-motor/wiki)
 
-* [Ожившие фильмы. Вектор-06Ц.](https://github.com/drilnet/vector-06c-kino/wiki)
+* [Ожившее кино. Вектор-06Ц.](https://github.com/drilnet/vector-06c-kino/wiki)
