@@ -2,7 +2,7 @@
 
 ![](https://github.com/drilnet/programming-perl-signature-images/blob/master/UA.png)
 
-Скрипт который подписывает цифровые фотографии.
+Скрипт, который подписывает цифровые фотографии.
 <br>
 Используется [ImageMagick](http://www.imagemagick.org).
 
