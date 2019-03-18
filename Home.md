@@ -27,7 +27,7 @@
 
 **Примечание.**
 <br>
-Информация о **Scribus**: [RUS](https://ru.wikipedia.org/wiki/Scribus), [UKR](https://uk.wikipedia.org/wiki/Scribus).
+Информация о [Scribus](http://www.scribus.net/): [RUS](https://ru.wikipedia.org/wiki/Scribus), [UKR](https://uk.wikipedia.org/wiki/Scribus).
 
 Откройте скрипт в любом текстовом редакторе (файл **signature-images.pl**).
 
