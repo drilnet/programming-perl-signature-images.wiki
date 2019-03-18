@@ -25,6 +25,10 @@
     Файл signature-images.pdf      - Скрипт в формате pdf (для печати).
     Файл signature-images.pl       - Сам скрипт.
 
+Примечание.
+<br>
+Информация о [Scribus](https://ru.wikipedia.org/wiki/Scribus) ([UKR](https://uk.wikipedia.org/wiki/Scribus)).
+
 Откройте скрипт в любом текстовом редакторе (файл **signature-images.pl**).
 
 Найдите строки:
