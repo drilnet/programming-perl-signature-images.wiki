@@ -25,7 +25,7 @@
     Файл signature-images.pdf      - Скрипт в формате pdf (для печати).
     Файл signature-images.pl       - Сам скрипт.
 
-Примечание.
+**Примечание.**
 <br>
 Информация о [Scribus](https://ru.wikipedia.org/wiki/Scribus) ([UKR](https://uk.wikipedia.org/wiki/Scribus)).
 
